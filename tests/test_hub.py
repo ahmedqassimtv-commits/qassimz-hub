@@ -62,8 +62,11 @@ class TestQassimzHub(unittest.TestCase):
             self.assertEqual(len(it["code"]), 2)
             codes.add(it["code"])
             if it["id"] == "qassimz-fonts":
-                # Linked before its first Windows build: listed, but no installer yet.
-                self.assertEqual(it["setup_url"], "")
+                # First Windows build published as pkg-qassimz-fonts-v0.1.3.
+                self.assertEqual(
+                    it["setup_url"],
+                    "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.3/QASSIMZ-FONTs-Setup-0.1.3.exe",
+                )
             else:
                 self.assertIn("qassimz-hub/releases/download/", it["setup_url"])
         self.assertEqual(len(codes), 14)
