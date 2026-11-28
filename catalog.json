@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:30:53Z",
+  "updated_at": "2026-11-28T18:34:03Z",
   "hub_repo": "ahmedqassimtv-commits/qassimz-hub",
   "hub": {
     "id": "qassimz-hub",
@@ -29,12 +29,12 @@
       "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-producer-v1.3.0/QASSIMZ-Producer-Portable.zip"
     },
     "qassimz-thumbs": {
-      "version": "1.4.0",
-      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/QASSIMZ-Thumbs-Setup-1.4.0.exe",
-      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/QASSIMZ-Thumbs-Portable.zip",
-      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/manifest.json",
-      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/qassimz-thumbs-v1.0.0.qpkg",
-      "delta_qpkg_size": 2455548
+      "version": "1.4.1",
+      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/QASSIMZ-Thumbs-Setup-1.4.1.exe",
+      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/QASSIMZ-Thumbs-Portable.zip",
+      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/manifest.json",
+      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/qassimz-thumbs-v1.4.1.qpkg",
+      "delta_qpkg_size": 21162379
     },
     "qassimz-organizer": {
       "version": "1.4.0",
@@ -82,12 +82,12 @@
       "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-vox-fx-v2.4.0/QASSIMZ_VOX_FX_Setup.exe"
     },
     "qassimz-fonts": {
-      "version": "0.1.0",
-      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/QASSIMZ-FONTs-Setup-0.1.0.exe",
-      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/QASSIMZ-FONTs-Portable.zip",
-      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/manifest.json",
-      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/qassimz-fonts-v0.1.0.qpkg",
-      "delta_qpkg_size": 23877819
+      "version": "0.1.1",
+      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/QASSIMZ-FONTs-Setup-0.1.1.exe",
+      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/QASSIMZ-FONTs-Portable.zip",
+      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/manifest.json",
+      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/qassimz-fonts-v0.1.1.qpkg",
+      "delta_qpkg_size": 23875163
     }
   },
   "items": [
@@ -332,14 +332,14 @@
         "Windows 10/11 x64"
       ],
       "accent": "#F43F5E",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "repo": "ahmedqassimtv-commits/qassimz-thumbs",
       "repo_public": true,
-      "setup_filename": "QASSIMZ-Thumbs-Setup-1.4.0.exe",
-      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/QASSIMZ-Thumbs-Setup-1.4.0.exe",
-      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/QASSIMZ-Thumbs-Portable.zip",
-      "setup_size": 4630235,
-      "setup_sha256": "12183ea5a67031222e209955f66e68c2d0fe4622cbaec18b83c43fcf5a64dd1c",
+      "setup_filename": "QASSIMZ-Thumbs-Setup-1.4.1.exe",
+      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/QASSIMZ-Thumbs-Setup-1.4.1.exe",
+      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/QASSIMZ-Thumbs-Portable.zip",
+      "setup_size": 17376341,
+      "setup_sha256": "d92071217852f7a20fad44c3b06dbb4324afdc5efec01a09633ca7dbfb13bf14",
       "release_notes_ar": "تحسين جذري لاستهلاك الذاكرة في Shell Extension، واجهة استوديو جديدة بهوية Th، خط Google Sans أوفلاين، وتنقّل كامل بالأسهم.",
       "detection": {
         "uninstall_ids": [
@@ -361,10 +361,10 @@
         ]
       },
       "fallback_setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-thumbs/releases/download/v1.1.0/QASSIMZ-Thumbs-Setup-1.1.0.exe",
-      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/manifest.json",
-      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.0/qassimz-thumbs-v1.0.0.qpkg",
-      "delta_qpkg_size": 2455548,
-      "delta_manifest_sha256": "1c36adb4fd48d07d3bfc4857278a1eb6a8141950988b404900c3d4883e336597"
+      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/manifest.json",
+      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-thumbs-v1.4.1/qassimz-thumbs-v1.4.1.qpkg",
+      "delta_qpkg_size": 21162379,
+      "delta_manifest_sha256": "11c3927658d72810d37938b03cdb4cc81026829fe5bd565de7a9f664c42fffcd"
     },
     {
       "id": "qassimz-organizer",
@@ -781,13 +781,13 @@
         "Windows 10/11 x64"
       ],
       "accent": "#F59E0B",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "repo": "ahmedqassimtv-commits/qassimz-fonts",
       "repo_public": true,
-      "setup_filename": "QASSIMZ-FONTs-Setup-0.1.0.exe",
-      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/QASSIMZ-FONTs-Setup-0.1.0.exe",
-      "setup_size": 19467040,
-      "setup_sha256": "773952b19eacaec06da86844e316a7501cfbb10d608889dc9f106f202870dc4c",
+      "setup_filename": "QASSIMZ-FONTs-Setup-0.1.1.exe",
+      "setup_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/QASSIMZ-FONTs-Setup-0.1.1.exe",
+      "setup_size": 19466915,
+      "setup_sha256": "e3fdb3da53849b19aefe3316c07d46c5c3dbc5a9915d7dedc4fb4147345935a1",
       "release_notes_ar": "الإصدار الأول: مكتبة خطوط محلية بهوية قاسمز الحبرية، معاينة حيّة، تثبيت فوري على ويندوز، وقراءة الحقوق والترخيص من ملف الخط.",
       "detection": {
         "uninstall_ids": [
@@ -808,11 +808,11 @@
           "/AUTORUN=0"
         ]
       },
-      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/QASSIMZ-FONTs-Portable.zip",
-      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/manifest.json",
-      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.0/qassimz-fonts-v0.1.0.qpkg",
-      "delta_qpkg_size": 23877819,
-      "delta_manifest_sha256": "6b896e33509a7d97497dd3d90de0b24b6e31e191a4a14ae92d637cc73f9cc336"
+      "portable_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/QASSIMZ-FONTs-Portable.zip",
+      "delta_manifest_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/manifest.json",
+      "delta_qpkg_url": "https://github.com/ahmedqassimtv-commits/qassimz-hub/releases/download/pkg-qassimz-fonts-v0.1.1/qassimz-fonts-v0.1.1.qpkg",
+      "delta_qpkg_size": 23875163,
+      "delta_manifest_sha256": "3e69f387bfc593de54c2cf1e209cdc7b4fa72caa2080c69ea14b2b95ff955678"
     }
   ]
 }
